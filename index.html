@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fonoclick Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <h1>🔍 Fonoclick Pro</h1>
+
+  <div class="card">
+    <p>Busca algo que empiece con:</p>
+    <h2 id="sonido">ma</h2>
+  </div>
+
+  <video id="camera" autoplay playsinline></video>
+
+  <button onclick="capturar()">📸 Capturar</button>
+
+  <div class="progress">
+    <div id="barra"></div>
+  </div>
+
+  <h3 id="resultado">Cargando IA...</h3>
+
+  <p>⭐ Puntos: <span id="puntos">0</span></p>
+
+</div>
+
+<canvas id="canvas" style="display:none;"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd"></script>
+<script src="script.js"></script>
+</body>
+</html>

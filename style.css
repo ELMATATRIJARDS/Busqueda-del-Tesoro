@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eef6ff;
+}
+
+.app {
+  max-width: 500px;
+  margin: auto;
+  padding: 15px;
+  text-align: center;
+}
+
+/* 📱 Tipografía adaptable */
+h1 {
+  font-size: 6vw;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 8vw;
+  margin: 10px 0;
+}
+
+h3 {
+  font-size: 5vw;
+}
+
+/* 📹 Cámara */
+video {
+  width: 100%;
+  border-radius: 15px;
+  margin-top: 10px;
+}
+
+/* 🔘 Botón táctil cómodo */
+button {
+  width: 100%;
+  padding: 18px;
+  font-size: 5vw;
+  margin-top: 10px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 12px;
+}
+
+/* 📦 Tarjeta */
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+/* 📊 Barra progreso */
+.progress {
+  width: 100%;
+  height: 12px;
+  background: #ddd;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+#barra {
+  height: 100%;
+  width: 0%;
+  background: #4CAF50;
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+/* 💻 Ajuste para pantallas grandes */
+@media (min-width: 600px) {
+  h1 { font-size: 28px; }
+  h2 { font-size: 32px; }
+  h3 { font-size: 20px; }
+
+  button {
+    font-size: 18px;
+    padding: 15px;
+  }
+}
